@@ -46,7 +46,7 @@
 - category: conference
   tag: "ICDE'26"
   title: "RL-Paxos: Relieving the Leader's Burden with Efficient Task Offloading in Distributed Consensus"
-  url: "https://icde2026.github.io/"
+  url: "https://ieeexplore.ieee.org/abstract/document/11629166"
   authors: "Chenhao Zhang, Jinquan Wang, Meng Han, Bing Wei, **Xiaojian Liao<sup>✉</sup>**, Limin Xiao, and Shanchen Pang"
   venue: "Proceedings of the 42nd IEEE International Conference on Data Engineering (ICDE 2026)"
   ccf_rank: "CCF-A"
@@ -176,7 +176,27 @@
 # =========================== 📖 期刊论文 ===========================
 
 - category: journal
-  tag: "ACM ToS'26"
+  tag: "IEEE TPDS'26"
+  title: "CeeTrain: Fast Geo-Distributed Model Training Across Heterogeneous GPUs and Networks in Cloud-Edge-End Computing Environments"
+  url: "https://ieeexplore.ieee.org/document/11716558"
+  authors: "Jinquan Wang<sup>#</sup>, **Xiaojian Liao<sup>#</sup>**, Xuzhao Liu, Yuntong Li, Zhisheng Huo, Jiashun Suo, Runnan Shen, Xilong Xie, Xiangrong Xu, Liang Wang, Limin Xiao, and Minyi Guo"
+  venue: "IEEE Transactions on Parallel and Distributed Systems (IEEE TPDS 2026)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2026
+
+- category: journal
+  tag: "IEEE TCAD'26"
+  title: "PLA: Point Cloud LLM Understanding Accelerator via Two-Stage Point Token Pruning and Foldable Systolic Array"
+  url: "https://doi.org/10.1109/TCAD.2026.3739022"
+  authors: "Hao Zhang, Tianhao Cai, Limin Xiao, Meng Han, Xilong Xie, **Xiaojian Liao**, and Liang Wang"
+  venue: "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (IEEE TCAD 2026)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2026
+
+- category: journal
+  tag: "ACM TOS'26"
   title: "Speeding Up Write-Read Orders in Disaggregated Storage"
   url: "https://dl.acm.org/doi/abs/10.1145/3829363"
   authors: "Shaoxun Zeng, **Xiaojian Liao**, Hao Guo, Jiwu Shu, Youyou Lu"
