@@ -34,16 +34,6 @@
   year: 2027
 
 - category: conference
-  tag: "NeurIPS'26"
-  title: "DaCe-DT: Data-Centric Offline Multi-Task Reinforcement Learning via Adaptive Prompts and Trajectory Correction for Heterogeneous Tasks"
-  url: "https://arxiv.org/abs/2610.11085"
-  authors: "Chenhao Zhang, Xinfei Wang, Shudong Wang, Shanchen Pang, Haiyuan Gui, Wenhao Ji, Meng Han, **Xiaojian Liao**"
-  venue: "Proceedings of the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)"
-  ccf_rank: "CCF-A"
-  note: ""
-  year: 2026
-
-- category: conference
   tag: "ICML'26"
   title: "ReMoE: Boosting Expert Reuse through Router Fine-Tuning in Memory-Constrained MoE LLM Inference"
   url: "https://arxiv.org/abs/2605.27081"
@@ -64,6 +54,26 @@
   year: 2026
 
 - category: conference
+  tag: "ICDE'26"
+  title: "RL-Paxos: Relieving the Leader's Burden with Efficient Task Offloading in Distributed Consensus"
+  url: "https://ieeexplore.ieee.org/abstract/document/11629166"
+  authors: "Chenhao Zhang, Jinquan Wang, Meng Han, Bing Wei, **Xiaojian Liao<sup>✉</sup>**, Limin Xiao, and Shanchen Pang"
+  venue: "Proceedings of the 42nd IEEE International Conference on Data Engineering (ICDE 2026)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2026
+
+- category: conference
+  tag: "NeurIPS'26"
+  title: "DaCe-DT: Data-Centric Offline Multi-Task Reinforcement Learning via Adaptive Prompts and Trajectory Correction for Heterogeneous Tasks"
+  url: "https://arxiv.org/abs/2610.11085"
+  authors: "Chenhao Zhang, Xinfei Wang, Shudong Wang, Shanchen Pang, Haiyuan Gui, Wenhao Ji, Meng Han, **Xiaojian Liao**"
+  venue: "Proceedings of the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2026
+
+- category: conference
   tag: "AAAI'26"
   title: "Soft Conflict-Resolution Decision Transformer for Offline Multi-Task Reinforcement Learning"
   url: "https://arxiv.org/abs/2511.13133"
@@ -74,14 +84,14 @@
   year: 2026
 
 - category: conference
-  tag: "ICDE'26"
-  title: "RL-Paxos: Relieving the Leader's Burden with Efficient Task Offloading in Distributed Consensus"
-  url: "https://ieeexplore.ieee.org/abstract/document/11629166"
-  authors: "Chenhao Zhang, Jinquan Wang, Meng Han, Bing Wei, **Xiaojian Liao<sup>✉</sup>**, Limin Xiao, and Shanchen Pang"
-  venue: "Proceedings of the 42nd IEEE International Conference on Data Engineering (ICDE 2026)"
+  tag: "ASPLOS'25"
+  title: "CoServe: Efficient Collaboration-of-Experts (CoE) Model Inference with Limited Memory"
+  url: "https://dl.acm.org/doi/10.1145/3676641.3715986"
+  authors: "Jiashun Suo, **Xiaojian Liao<sup>✉</sup>**, Limin Xiao<sup>✉</sup>, Li Ruan, Jinquan Wang, Xiao Su, Zhisheng Huo"
+  venue: "Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 (ASPLOS 2025)"
   ccf_rank: "CCF-A"
   note: ""
-  year: 2026
+  year: 2025
 
 - category: conference
   tag: "MICRO'25"
@@ -99,16 +109,6 @@
   url: "https://www.arxiv.org/abs/2505.06625"
   authors: "Tianhao Cai, Liang Wang, Limin Xiao, Meng Han, Zeyu Wang, Lin Sun, **Xiaojian Liao**"
   venue: "Proceedings of the 61st ACM/IEEE Design Automation Conference (DAC 2025)"
-  ccf_rank: "CCF-A"
-  note: ""
-  year: 2025
-
-- category: conference
-  tag: "ASPLOS'25"
-  title: "CoServe: Efficient Collaboration-of-Experts (CoE) Model Inference with Limited Memory"
-  url: "https://dl.acm.org/doi/10.1145/3676641.3715986"
-  authors: "Jiashun Suo, **Xiaojian Liao<sup>✉</sup>**, Limin Xiao<sup>✉</sup>, Li Ruan, Jinquan Wang, Xiao Su, Zhisheng Huo"
-  venue: "Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 (ASPLOS 2025)"
   ccf_rank: "CCF-A"
   note: ""
   year: 2025

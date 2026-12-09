@@ -1,6 +1,8 @@
-{% assign services = site.data.services | sort: "year" | reverse %}
+{% assign service_year_groups = site.data.services | group_by: "year" | sort: "name" | reverse %}
 <div class="services-list">
-{% for service in services %}
+{% for group in service_year_groups %}
+  {% for service in group.items %}
   <div class="service-item">{{ service.year }}, {{ service.role }} of {% if service.url %}<a href="{{ service.url | escape }}">{{ service.event }}</a>{% else %}{{ service.event }}{% endif %}</div>
+  {% endfor %}
 {% endfor %}
 </div>
