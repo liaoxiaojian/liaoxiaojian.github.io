@@ -14,6 +14,36 @@
 # =============================================================================
 
 - category: conference
+  tag: "FAST'27"
+  title: "CascadeKV: Efficiently Cascading I/O Stages for Fast LLM KVCache Access"
+  url: ""
+  authors: "Xinchen Yang, **Xiaojian Liao<sup>✉</sup>**, Xuzhao Liu, Xiongwei Zhu, Jiashun Suo, Yuanqiu Lv, Liang Wang, Limin Xiao"
+  venue: "Proceedings of the 25th USENIX Conference on File and Storage Technologies (FAST 2027)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2027
+
+- category: conference
+  tag: "FAST'27"
+  title: "Pace: Eliminating Coherence Churn in Partially-Coherent Shared CXL Memory"
+  url: ""
+  authors: "Qing Wang, Fan Yang, Hao Guo, Zhuohui Duan, Youmin Chen, **Xiaojian Liao**, Yuhao Zhang, Zhihang Tang, Chengying Huan, Guihai Chen, Chen Tian"
+  venue: "Proceedings of the 25th USENIX Conference on File and Storage Technologies (FAST 2027)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2027
+
+- category: conference
+  tag: "NeurIPS'26"
+  title: "DaCe-DT: Data-Centric Offline Multi-Task Reinforcement Learning via Adaptive Prompts and Trajectory Correction for Heterogeneous Tasks"
+  url: "https://arxiv.org/abs/2610.11085"
+  authors: "Chenhao Zhang, Xinfei Wang, Shudong Wang, Shanchen Pang, Haiyuan Gui, Wenhao Ji, Meng Han, **Xiaojian Liao**"
+  venue: "Proceedings of the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2026
+
+- category: conference
   tag: "ICML'26"
   title: "ReMoE: Boosting Expert Reuse through Router Fine-Tuning in Memory-Constrained MoE LLM Inference"
   url: "https://arxiv.org/abs/2605.27081"
@@ -177,6 +207,16 @@
 
 - category: journal
   tag: "IEEE TPDS'26"
+  title: "CoServe2: Accelerating Collaboration-of-Experts Inference by Reducing Dynamic Memory Allocation"
+  url: "https://doi.org/10.1109/TPDS.2026.3756123"
+  authors: "Jiashun Suo, **Xiaojian Liao<sup>✉</sup>**, Limin Xiao<sup>✉</sup>, Xiao Su, Jinquan Wang, Li Ruan, Zhisheng Huo, Ziheng Zhou, Liang Wang"
+  venue: "IEEE Transactions on Parallel and Distributed Systems (IEEE TPDS 2026)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2026
+
+- category: journal
+  tag: "IEEE TPDS'26"
   title: "CeeTrain: Fast Geo-Distributed Model Training Across Heterogeneous GPUs and Networks in Cloud-Edge-End Computing Environments"
   url: "https://ieeexplore.ieee.org/document/11716558"
   authors: "Jinquan Wang<sup>#</sup>, **Xiaojian Liao<sup>#</sup>**, Xuzhao Liu, Yuntong Li, Zhisheng Huo, Jiashun Suo, Runnan Shen, Xilong Xie, Xiangrong Xu, Liang Wang, Limin Xiao, and Minyi Guo"
@@ -212,6 +252,16 @@
   authors: "Xilong Xie, Liang Wang, Limin Xiao, Li Ruan, Tairan Zhang, Jinquan Wang, Yongyue Wang, and **Xiaojian Liao**"
   venue: "IEEE Transactions on Computers (IEEE TC 2026), Volume: 75, Issue: 2"
   ccf_rank: "CCF-A"
+  note: ""
+  year: 2026
+
+- category: journal
+  tag: "大数据"
+  title: "CEDFS: A Storage Acceleration System for Cloud-Edge-Device Cross-Domain Distributed Training"
+  url: "https://www.j-bigdataresearch.com.cn/cn/article/doi/10.11959/j.issn.2096-0271.BDR26214"
+  authors: "Xuzhao Liu, Shengyang Tan, **Xiaojian Liao<sup>✉</sup>**, Zhisheng Huo<sup>✉</sup>, Jinquan Wang, Yiming Chen, Yusen Zhang, Runze Sun, Limin Xiao"
+  venue: "Journal of BIG DATA RESEARCH (大数据 in Chinese), 2026"
+  ccf_rank: "CCF-T2"
   note: ""
   year: 2026
 
@@ -272,16 +322,6 @@
   title: "PipeBoost: Resilient Pipelined Architecture for Fast Serverless LLM Scaling"
   url: "https://arxiv.org/abs/2503.17707"
   authors: "Chongpeng Liu, **Xiaojian Liao<sup>✉</sup>**, Hancheng Liu, Limin Xiao, Jianxin Li<sup>✉</sup>"
-  venue: ""
-  ccf_rank: ""
-  note: ""
-  year: 2025
-
-- category: preprint
-  tag: ""
-  title: "DeepCEE: Efficient Cross-Region Model Distributed Training System under Heterogeneous GPUs and Networks"
-  url: "https://arxiv.org/abs/2505.15536v2"
-  authors: "Jinquan Wang<sup>#</sup>, **Xiaojian Liao<sup>#</sup>**, Xuzhao Liu, Jiashun Suo, Zhisheng Huo, Chenhao Zhang, Xiangrong Xu, Runnan Shen, Xilong Xie, Limin Xiao"
   venue: ""
   ccf_rank: ""
   note: ""

@@ -1,34 +1,41 @@
 {% comment %}
   =============================================================================
   论文列表渲染模板
-  由 _data/papers.yml 驱动，自动按类别分组渲染
+  由 _data/papers.yml 驱动，会议和期刊论文按年份分组，预印本单独展示
   =============================================================================
 {% endcomment %}
 
 (✉: corresponding authors, #: co-first authors)
 
-{% assign categories = "conference|journal|preprint" | split: "|" %}
-{% assign category_labels = "📰 Conference Papers|📖 Journal Papers|✍️ Preprint" | split: "|" %}
+{% assign published_papers = site.data.papers | where_exp: "paper", "paper.category != 'preprint'" %}
+{% assign year_groups = published_papers | group_by: "year" | sort: "name" | reverse %}
+{% assign preprint_groups = site.data.papers | where: "category", "preprint" | group_by: "category" %}
+{% assign paper_groups = year_groups | concat: preprint_groups %}
 
-{% for cat in categories %}
-  {% assign idx = forloop.index0 %}
-  {% assign cat_papers = site.data.papers | where: "category", cat %}
-  {% if cat_papers.size > 0 %}
-## {{ category_labels[idx] }}
-
-    {% for paper in cat_papers %}
-### {% if paper.tag != "" %}[{{ paper.tag }}] {% endif %}[{{ paper.title }}]({{ paper.url }})  
-{{ paper.authors }}  
-      {% if paper.venue != "" and paper.ccf_rank != "" %}
-{{ paper.venue }}, <span class="red-text">({{ paper.ccf_rank }})</span>
-      {% elsif paper.venue != "" %}
-{{ paper.venue }}
-      {% elsif paper.ccf_rank != "" %}
-<span class="red-text">({{ paper.ccf_rank }})</span>
-      {% endif %}
-      {% if paper.note != "" %}
-<span class="red-text">{{ paper.note }}</span>
-      {% endif %}
-    {% endfor %}
+{% for group in paper_groups %}
+  {% if group.name == "preprint" %}
+## ✍️ Preprint
+  {% else %}
+## {{ group.name }}
   {% endif %}
+
+  {% for paper in group.items %}
+### {% if paper.tag != "" %}[{{ paper.tag }}] {% endif %}[{{ paper.title }}]({{ paper.url }})  
+
+<p class="publication-authors">
+  <span class="publication-author-names">{% assign authors = paper.authors | split: ", " %}{% for author in authors %}<span class="publication-author"{% if author contains site.author.name %} data-site-author{% endif %} markdown="span">{{ author }}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+  <button class="publication-authors-toggle" type="button" aria-expanded="false" hidden>Show all<span class="sr-only"> authors</span></button>
+</p>
+
+    {% if paper.venue != "" and paper.ccf_rank != "" %}
+{{ paper.venue }}, <span class="red-text">({{ paper.ccf_rank }})</span>
+    {% elsif paper.venue != "" %}
+{{ paper.venue }}
+    {% elsif paper.ccf_rank != "" %}
+<span class="red-text">({{ paper.ccf_rank }})</span>
+    {% endif %}
+    {% if paper.note != "" %}
+<span class="red-text">{{ paper.note }}</span>
+    {% endif %}
+  {% endfor %}
 {% endfor %}

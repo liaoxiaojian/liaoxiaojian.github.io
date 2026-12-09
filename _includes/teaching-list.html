@@ -8,7 +8,7 @@
 {% if site.data.teaching and site.data.teaching.size > 0 %}
 <div class="teaching-list">
   {% for item in site.data.teaching %}
-  <div class="teaching-item">{{ item.course }}{% if item.audience %}，{{ item.audience }}{% endif %}{% if item.year %}，{{ item.year }}{% endif %}</div>
+  <div class="teaching-item">{{ item.course }}{% if item.audience %}, {{ item.audience }}{% endif %}{% if item.year %}, {{ item.year }}{% endif %}</div>
   {% endfor %}
 </div>
 {% else %}

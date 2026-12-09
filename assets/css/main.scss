@@ -263,6 +263,48 @@ h1:before, .anchor:before {
   background: none;
 }
 
+.publication-authors--compact {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35em;
+
+  .publication-author-names {
+    min-width: 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+}
+
+.publication-authors--dense .publication-author-names {
+  font-size: 0.85em;
+}
+
+
+.publication-authors-toggle {
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: $link-color;
+  font: inherit;
+  font-size: 0.85em;
+  text-decoration: underline;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+
+.publication-authors-toggle--icon {
+  font-size: 0;
+
+  &::after {
+    content: "+";
+    font-size: 1rem;
+  }
+}
+
+
 /* Section label for Recent Projects / Past Projects */
 .page__content h2 {
   font-size: $type-size-3;

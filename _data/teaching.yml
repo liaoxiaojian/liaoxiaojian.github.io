@@ -7,14 +7,14 @@
 #   year:     开课年份
 # =============================================================================
 
-- course: "操作系统"
-  audience: "本科生"
+- course: "Operating Systems"
+  audience: "Undergraduate"
   year: 2026
 
-- course: "科研课堂：人工智能驱动的计算机存储系统技术"
-  audience: "本科生"
-  year: 2026, Spring
+- course: "Research Seminar: AI-Driven Computer Storage Systems"
+  audience: "Undergraduate"
+  year: "Spring 2026"
 
-- course: "科研课堂：人工智能系统技术研究"
-  audience: "本科生"
-  year: 2026, Fall
+- course: "Research Seminar: AI Systems and Technologies"
+  audience: "Undergraduate"
+  year: "Fall 2026"
