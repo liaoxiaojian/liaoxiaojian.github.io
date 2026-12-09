@@ -22,10 +22,7 @@
   {% for paper in group.items %}
 ### {% if paper.tag != "" %}[{{ paper.tag }}] {% endif %}[{{ paper.title }}]({{ paper.url }})  
 
-<p class="publication-authors">
-  <span class="publication-author-names">{% assign authors = paper.authors | split: ", " %}{% for author in authors %}<span class="publication-author"{% if author contains site.author.name %} data-site-author{% endif %} markdown="span">{{ author }}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
-  <button class="publication-authors-toggle" type="button" aria-expanded="false" hidden>Show all<span class="sr-only"> authors</span></button>
-</p>
+{{ paper.authors }}
 
     {% if paper.venue != "" and paper.ccf_rank != "" %}
 {{ paper.venue }}, <span class="red-text">({{ paper.ccf_rank }})</span>
