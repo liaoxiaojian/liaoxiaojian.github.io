@@ -14,9 +14,19 @@
 # =============================================================================
 
 - category: conference
+  tag: "ICLR'27"
+  title: "KVFlow: Cross-Instance KV Cache Flow for Efficient and Balanced LLM Serving"
+  url: "https://openreview.net/forum?id=rSmF1Rm9sr"
+  authors: "Jiashun Suo, Yiming Chen, **Xiaojian Liao<sup>✉</sup>**, Limin Xiao, Xinchen Yang, Xuzhao Liu, Junlin Li, Liang Wang"
+  venue: "Proceedings of the 15th International Conference on Learning Representations (ICLR 2027)"
+  ccf_rank: "CCF-A"
+  note: ""
+  year: 2027
+
+- category: conference
   tag: "FAST'27"
   title: "CascadeKV: Efficiently Cascading I/O Stages for Fast LLM KVCache Access"
-  url: ""
+  url: "https://www.usenix.org/conference/fast27"
   authors: "Xinchen Yang, **Xiaojian Liao<sup>✉</sup>**, Xuzhao Liu, Xiongwei Zhu, Jiashun Suo, Yuanqiu Lv, Liang Wang, Limin Xiao"
   venue: "Proceedings of the 25th USENIX Conference on File and Storage Technologies (FAST 2027)"
   ccf_rank: "CCF-A"
@@ -26,7 +36,7 @@
 - category: conference
   tag: "FAST'27"
   title: "Pace: Eliminating Coherence Churn in Partially-Coherent Shared CXL Memory"
-  url: ""
+  url: "https://www.usenix.org/conference/fast27"
   authors: "Qing Wang, Fan Yang, Hao Guo, Zhuohui Duan, Youmin Chen, **Xiaojian Liao**, Yuhao Zhang, Zhihang Tang, Chengying Huan, Guihai Chen, Chen Tian"
   venue: "Proceedings of the 25th USENIX Conference on File and Storage Technologies (FAST 2027)"
   ccf_rank: "CCF-A"
